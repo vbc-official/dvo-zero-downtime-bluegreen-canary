@@ -1,0 +1,17 @@
+{
+  "name": "dvo-zero-downtime-bluegreen-canary",
+  "displayName": "Zero-Downtime Blue-Green and Canary Progressive Rollouts (Triển khai không gián đoạn theo mô hình Blue-Green và Canary)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-zero-downtime-bluegreen-canary",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Zero-Downtime Blue-Green and Canary Progressive Rollouts | Triển khai không gián đoạn theo mô hình Blue-Green và Canary - Điều phối phát hành Blue-Green và Canary không downtime",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-zero-downtime-bluegreen-canary (Triển khai không gián đoạn theo mô hình Blue-Green và Canary) to my current task",
+    "Validate inputs and checklist for dvo-zero-downtime-bluegreen-canary"
+  ]
+}
